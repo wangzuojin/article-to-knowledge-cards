@@ -1,0 +1,5 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "Turn pasted text or Markdown/TXT files into 5-8 knowledge cards."
+  brand_color: "#3B82F6"
+  default_prompt: "Use $skill-make-knowledge-cards to turn this article into 5-8 knowledge cards."
